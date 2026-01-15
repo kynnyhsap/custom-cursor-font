@@ -8,8 +8,8 @@
   },
   "scripts": {
     "dev": "bun run cli/index.ts",
-    "build": "bun build cli/index.ts --compile --outfile dist/custom-cursor-font",
-    "install-cli": "bun run build && cp dist/custom-cursor-font ~/.local/bin/custom-cursor-font"
+    "compile": "bun build cli/index.ts --compile --outfile dist/custom-cursor-font",
+    "install-cli": "bun run compile && cp dist/custom-cursor-font ~/.local/bin/custom-cursor-font"
   },
   "private": true,
   "devDependencies": {

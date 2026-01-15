@@ -1,0 +1,25 @@
+{
+  "name": "custom-cursor-font",
+  "version": "1.0.0",
+  "module": "cli/index.ts",
+  "type": "module",
+  "bin": {
+    "custom-cursor-font": "./cli/index.ts"
+  },
+  "scripts": {
+    "dev": "bun run cli/index.ts",
+    "build": "bun build cli/index.ts --compile --outfile dist/custom-cursor-font",
+    "install-cli": "bun run build && cp dist/custom-cursor-font ~/.local/bin/custom-cursor-font"
+  },
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@inquirer/prompts": "^8.2.0",
+    "commander": "^14.0.2"
+  }
+}
